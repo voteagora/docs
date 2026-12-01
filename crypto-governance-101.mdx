@@ -54,14 +54,14 @@ Governor contracts are responsible for:
 <Note>
   The governance system can start with tight controls and gradually transition
   to more permissionless governance as your community matures. See the [choose
-  your own adventure](#chose-your-own-adventure) section for more details.
+  your own adventure](#choose-your-own-adventure) section for more details.
 </Note>
 
-[**View the Full Agora Governor Documentation**](#) for detailed explanations, code references, and best practices.
+[**View the Full Agora Governor Documentation**](/agora-governor) for detailed explanations, code references, and best practices.
 
-## Chosing a Token
+## Choosing a Token
 
-So far, we have seen that the Agora Governance Operating System has a powerful set of tools to make sure you can run flexible, secure and resilient governance process. But how do you actual govern it?
+So far, we have seen that the Agora Governance Operating System has a powerful set of tools to make sure you can run flexible, secure and resilient governance process. But how do you actually govern it?
 
 The two most common ways protocols are governed are using tokens. These tokens then represent a given number of votes. Traditional crypto governance is **one token, one vote.** So that means the more tokens, the more votes. However, it is also common to make an NFT (ERC-721) your governance token. Given that NFTs typically have less supply, this could lead to a more deliberate governance system with a smaller number of delegates or token holders that can participate. These are all choices to be made as you setup your governance system
 
@@ -70,7 +70,7 @@ The two most common ways protocols are governed are using tokens. These tokens t
 
 A token is smart contract that implements standard interfaces that acts as currency or store of value. The two most popular token standard interfaces in the crypto community and specifically on the EVM is the [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) and [ERC-721](https://eips.ethereum.org/EIPS/eip-721) (NFT) token contracts.
 
-We will go over the details that are important to governance below, but for a more indepth understanding of these tokens, their wallet support etc, please refer to the official standards above.
+We will go over the details that are important to governance below, but for a more in-depth understanding of these tokens, their wallet support etc, please refer to the official standards above.
 
 </Note>
 
@@ -90,7 +90,7 @@ At its core, ERC20 is a versatile token standard that defines how tokens are tra
   <Note>
     The default for `AgoraGovernor` is to use voting power at the snapshot of
     the block when the proposal is created. That way, if delegation or someone
-    buys a bunch of tokens to inluence a specific vote, they won't be able to do
+    buys a bunch of tokens to influence a specific vote, they won't be able to do
     it for that proposal and will have to wait for the next one
   </Note>
 - **Compatibility with Agora and Custom Modules**
@@ -249,9 +249,9 @@ For implementation details, refer to the [OpenZeppelin Checkpoints Documentation
 
 ## Launch Your Token
 
-Launching a token is core step in establishing your community's crypto governance system. Beyond simply minting assets, thoughtful token design, tokenomics and distribution shape the dynamics of governance participation, delegation, and decision-making. Agora's Launch offering streamlines the token creation process—ensuring compliance, flexibility, and seamless integration with the Agora governance operating system.
+Launching a token is a core step in establishing your community's crypto governance system. Beyond simply minting assets, thoughtful token design, tokenomics and distribution shape the dynamics of governance participation, delegation, and decision-making. Agora's Launch offering streamlines the token creation process—ensuring compliance, flexibility, and seamless integration with the Agora governance operating system.
 
-[Agora Token Launch](https://www.notion.so/Introducing-Agora-Launch-15b528b28fc480b29461f5b444d936fe?pvs=21) is a suite of products that Agora offers to give you the flexibiltiy you need when launching your token.
+[Agora Token Launch](https://www.notion.so/Introducing-Agora-Launch-15b528b28fc480b29461f5b444d936fe?pvs=21) is a suite of products that Agora offers to give you the flexibility you need when launching your token.
 
 Once your token is live and there is a circulating supply, users can delegate, vote, and create proposals that will shape your community.
 
@@ -260,8 +260,8 @@ Once your token is live and there is a circulating supply, users can delegate, v
   governance can help you build a great community but it is not related to your
   token price, or the dynamics of your token economics. These dynamics are
   rightfully called: tokenomics. Agora has partnered with some of the top and
-  reputable tokenomics experts in the business. Learn more by explore our
-  services partners here: [Service Partners](https://agora.xyz/partners)
+  reputable tokenomics experts in the business. Learn more by exploring our
+  service partners here: [Service Partners](https://agora.xyz/partners)
 </Note>
 
 ## Interacting with your Governor
@@ -290,9 +290,9 @@ Learn more about [Agora Security](/security).
   your safety and the safety of your community that you get all of your code audited.
 </Warning>
 
-## Chose your own adventure
+## Choose your own adventure
 
-Every protocol's journey toward full permissionless, trustless governance is unique. While the end goal may be a fully self-sustaining, onchain community, it often makes sense to start from a more controlled environment and gradually open up. Here is an example path many of customers take:
+Every protocol's journey toward full permissionless, trustless governance is unique. While the end goal may be a fully self-sustaining, onchain community, it often makes sense to start from a more controlled environment and gradually open up. Here is an example path many of our customers take:
 
 **Tight Control to Start**
 
