@@ -3,8 +3,6 @@ title: Scoped Proposal Types
 description: Learn how to define secure, limited proposal types in a DAO using scopes.
 ---
 
-import Hint from '@site/src/components/Hint';
-
 # Scoped Proposal Types
 
 Scoped Proposal Types are a powerful tool to add limits on specific actions a proposal in a DAO can take, while forcing specific contract calls to flow through specific proposal types.  Instead of allowing a contract call with any value parameter, you can define **specific, safe actions** that certain proposal types are allowed to perform.  Additionally, once a scope is defined, other proposal types are blocked from making any similar call.
@@ -26,9 +24,9 @@ A **Proposal Type** is a template that defines:
 
 A **Scope** is a rule that says:
 
-<Hint type="tip">
+<Tip>
 “If this proposal type proposes a transaction that uses a specific contract and function, then the inputs must match specific conditions.  Additionally, if a rule exists, no other proposal type can propose a transaction with the same contract and function.”
-</Hint>
+</Tip>
 
 Each scope is bound to:
 
@@ -54,7 +52,7 @@ Let’s say your DAO has a proposal type called **"Treasury Settings"**. You wan
    - Function: `updateBudget(uint256)`
    - Rule: `newBudget < 1,000,000 tokens`
 
-Any proposal of this type, would then be limited in it's ability to invoke that contract's function, below 1,000,000 token.  
+Any proposal of this type, would then be limited in its ability to invoke that contract's function, below 1,000,000 token.  
 
 If not, it’s **invalid**.
 
@@ -88,9 +86,9 @@ When someone submits a proposal:
    - Comparisons are **checked**
 4. If everything passes, the proposal is valid
 
-<Hint type="note">
+<Note>
 This system currently supports basic types only: `uint`, `address`, and `bytes32`.
-</Hint>
+</Note>
 
 ---
 
@@ -123,6 +121,6 @@ By assigning clear scopes to proposal types, you create **permissioned governanc
 - Contract **Module Builders**
 - Anyone defining **safe proposal flows**
 
-<Hint type="important">
+<Info>
 Scoped Proposal Types are a best practice for secure, maintainable DAO governance.
-</Hint>
+</Info>
