@@ -3,8 +3,6 @@ title: Transaction Simulation & Verification
 description: Deep simulation of DAO proposals using full governor and timelock context, with Tenderly support.
 ---
 
-import { Callout } from 'nextra/components'
-
 # Transaction Simulation & Verification
 
 When a proposal is submitted on-chain, it's critical to ensure that what’s being executed is safe, transparent, and does exactly what the proposer intends. That’s where **Transaction Simulation & Verification** comes in.
@@ -114,9 +112,9 @@ This ensures ETH movement is deliberate and easy to audit.
 
 If something passes but raises a concern (e.g. unverifiable contracts or decoded calldata with unknown selectors), we **warn but do not block**. These warnings are meant to guide further manual review.
 
-<Callout type="warning">
+<Warning>
   Simulation may pass with warnings. These indicate unusual behavior or unverifiable components that require additional scrutiny.
-</Callout>
+</Warning>
 
 ---
 
@@ -145,7 +143,7 @@ Each simulation links to the full Tenderly trace, including:
 - **Protocol Developers** can debug and verify proposals before submission  
 - **Governance Facilitators** can provide richer documentation and transparency to the community  
 
-<Callout type="info" emoji="🛡️">
+<Info>
 
 ## Big thanks to [Seatbelt](https://github.com/Uniswap/governance-seatbelt) 🧷
 
@@ -153,4 +151,4 @@ This feature was **heavily inspired** by the amazing work in the [Seatbelt proje
 
 If you're curious about how proposal-level simulations can be structured, we highly recommend checking out their codebase.
 
-</Callout>
+</Info>
